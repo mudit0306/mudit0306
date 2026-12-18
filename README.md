@@ -1,55 +1,68 @@
-<div align="center">
-  <img src="assets/hero.png" width="100%" alt="Mudit Gaur — Quality Engineering Architect; Enterprise Automation, AI Evaluation, QE Strategy" />
-</div>
+# Mudit Gaur
 
-<br/>
+**Quality Engineering Architect | Test Automation Architecture | GenAI Evaluation**  
+16+ years across enterprise banking, SaaS, and regulated medical-device software.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/muditgaur/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/mudit0306?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-243B53?style=flat-square&logo=github&logoColor=white" alt="GitHub projects" /></a>
-</div>
-
-## Engineering better quality at scale
-
-I'm a **Quality Engineering / Test Automation Architect with 16+ years of experience** across enterprise banking, SaaS, and regulated medical-device software. I design automation systems that are maintainable, improve delivery feedback, and help teams make better release decisions.
-
-My focus is where **test architecture, continuous quality engineering, and GenAI evaluation** intersect.
-
-### Selected engineering work
-
-<a href="https://github.com/mudit0306/autopilot-ui-recorder"><img src="assets/autopilot.png" alt="AutoPilot UI Recorder — browser recording, locator ranking and Java test generation" width="100%" /></a>
-
-<a href="https://github.com/mudit0306/SelfHealingPlaywrightAI"><img src="assets/self-healing.png" alt="Self-Healing Playwright AI — AI-assisted automation maintenance" width="100%" /></a>
-
-<a href="https://github.com/mudit0306/SauceLabsDemo_UIAutomation"><img src="assets/saucelabs.png" alt="SauceLabs Demo UI Automation — Java browser automation" width="100%" /></a>
-
-> These projects are independent portfolio repositories. Their individual READMEs describe their implementation and limitations.
-
-### What I bring to engineering teams
-
-| Quality architecture | AI quality engineering | Delivery acceleration |
-| :--- | :--- | :--- |
-| UI/API test framework design, automation modernization, test strategy and quality governance | LLM-as-a-judge, DeepEval, golden datasets and evaluation workflows | CI/CD integration, faster regression feedback, maintainability and reliability |
-
-### Selected professional impact
-
-- **40% faster regression execution** through API automation framework architecture.
-- **35% reduction in UI test flakiness** through Selenium-to-Playwright modernization.
-- **Under 45-minute testing feedback** through CI/CD pipeline improvements, replacing overnight runs.
-- **150+ traceable AI evaluation cases** established through a governed golden-dataset process.
-
-*These results summarize professional experience; employer-owned systems, datasets, and source code are not published here.*
-
-### Technology landscape
-
-**Languages** · Java · Python · JavaScript · C# · SQL  
-**Automation** · Playwright · Selenium · REST Assured · PyTest · JUnit · TestNG · Cucumber  
-**AI evaluation** · DeepEval · Ollama · LLM-as-a-judge · Golden datasets  
-**Engineering delivery** · GitLab CI/CD · Jenkins · GitHub Actions · Docker · AWS · Kubernetes
+[LinkedIn](https://www.linkedin.com/in/muditgaur/) · [GitHub repositories](https://github.com/mudit0306?tab=repositories)
 
 ---
 
-<div align="center">
-  <strong>Architecture first. Automation with purpose. Quality by design.</strong><br/>
-  <sub><a href="https://www.linkedin.com/in/muditgaur/">Connect on LinkedIn</a> · <a href="https://github.com/mudit0306?tab=repositories">Browse repositories</a></sub>
-</div>
+## Engineering better quality at scale
+
+I design automation systems and quality engineering practices that improve test reliability, accelerate feedback, and support better release decisions. My experience spans enterprise API and UI automation, framework modernization, CI/CD integration, technical mentoring, and evaluation approaches for enterprise GenAI applications.
+
+My current areas of focus are **test architecture, continuous quality engineering, and GenAI evaluation**.
+
+## Selected engineering projects
+
+### [AutoPilot UI Recorder](https://github.com/mudit0306/autopilot-ui-recorder)
+
+A local-first browser extension MVP that records supported browser interactions, derives locator candidates, and generates Java Playwright or Selenium starter code. It explores optional local Ollama-based locator ranking with a deterministic fallback.
+
+**Focus:** browser automation tooling · locator strategy · Java code generation · local-first design
+
+### [SelfHealingPlaywrightAI](https://github.com/mudit0306/SelfHealingPlaywrightAI)
+
+A Playwright/Groovy proof of concept exploring deterministic locator recovery through a selector registry and heuristic fallback, alongside a separate LLM-assisted selector-proposal workflow.
+
+**Focus:** locator recovery · selector registries · recovery observability · LLM-assisted maintenance
+
+### [SauceLabs Demo UI Automation](https://github.com/mudit0306/SauceLabsDemo_UIAutomation)
+
+A Java-based UI automation project demonstrating browser automation practice.
+
+**Focus:** Java · UI automation
+
+> These are independent portfolio projects. Each repository documents its own implementation, scope, and limitations. Employer-owned source code, datasets, and internal architecture are not published here.
+
+## What I bring to engineering teams
+
+| Quality architecture | AI quality engineering | Engineering delivery |
+| --- | --- | --- |
+| UI/API test architecture, automation modernization, risk-based testing, and quality governance | LLM-as-a-judge, DeepEval, golden datasets, and evaluation workflows | CI/CD integration, regression optimization, maintainability, and technical mentoring |
+
+## Selected professional impact
+
+- **40% reduction in regression execution time** through API automation framework improvements.
+- **35% reduction in UI test flakiness** through Selenium-to-Playwright modernization.
+- **Under 45 minutes for testing feedback**, replacing overnight execution through CI/CD improvements.
+- **150+ traceable AI evaluation cases** established through a governed golden-dataset process.
+
+These figures summarize professional experience described in my resume. They do not expose employer-owned implementations or confidential artifacts.
+
+## Technology landscape
+
+- **Languages:** Java, Python, JavaScript, C#, SQL
+- **UI and API automation:** Playwright, Selenium, REST Assured, PyTest
+- **Test frameworks:** JUnit, TestNG, Cucumber
+- **AI evaluation:** DeepEval, Ollama, LLM-as-a-judge, golden datasets
+- **Engineering delivery:** GitLab CI/CD, Jenkins, GitHub Actions, Docker
+- **Cloud and platforms:** AWS, Kubernetes
+
+## Engineering interests
+
+Enterprise quality engineering architecture · Agentic AI and RAG evaluation · AI-assisted test automation · Risk-based quality strategy · Continuous testing · Quality governance and measurement
+
+---
+
+**Architecture first. Automation with purpose. Quality by design.**
